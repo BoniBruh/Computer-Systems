@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\bonib\\Desktop\\Project\\CpuViewer\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD176AE-433A-4054-893D-B9B4BE2F89EE}|CpuViewer\\CpuViewer.csproj|c:\\users\\bonib\\desktop\\project\\cpuviewer\\cpuviewer\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AD176AE-433A-4054-893D-B9B4BE2F89EE}|CpuViewer\\CpuViewer.csproj|solutionrelative:cpuviewer\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD176AE-433A-4054-893D-B9B4BE2F89EE}|CpuViewer\\CpuViewer.csproj|c:\\users\\bonib\\desktop\\project\\cpuviewer\\cpuviewer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7AD176AE-433A-4054-893D-B9B4BE2F89EE}|CpuViewer\\CpuViewer.csproj|solutionrelative:cpuviewer\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD176AE-433A-4054-893D-B9B4BE2F89EE}|CpuViewer\\CpuViewer.csproj|c:\\users\\bonib\\desktop\\project\\cpuviewer\\cpuviewer\\models\\cpuinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AD176AE-433A-4054-893D-B9B4BE2F89EE}|CpuViewer\\CpuViewer.csproj|solutionrelative:cpuviewer\\models\\cpuinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7AD176AE-433A-4054-893D-B9B4BE2F89EE}|CpuViewer\\CpuViewer.csproj|c:\\users\\bonib\\desktop\\project\\cpuviewer\\cpuviewer\\services\\cpuinfoprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7AD176AE-433A-4054-893D-B9B4BE2F89EE}|CpuViewer\\CpuViewer.csproj|solutionrelative:cpuviewer\\services\\cpuinfoprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CpuInfoProvider.cs",
+              "DocumentMoniker": "C:\\Users\\bonib\\Desktop\\Project\\CpuViewer\\CpuViewer\\Services\\CpuInfoProvider.cs",
+              "RelativeDocumentMoniker": "CpuViewer\\Services\\CpuInfoProvider.cs",
+              "ToolTip": "C:\\Users\\bonib\\Desktop\\Project\\CpuViewer\\CpuViewer\\Services\\CpuInfoProvider.cs",
+              "RelativeToolTip": "CpuViewer\\Services\\CpuInfoProvider.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAgwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:00:32.489Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CpuInfo.cs",
+              "DocumentMoniker": "C:\\Users\\bonib\\Desktop\\Project\\CpuViewer\\CpuViewer\\Models\\CpuInfo.cs",
+              "RelativeDocumentMoniker": "CpuViewer\\Models\\CpuInfo.cs",
+              "ToolTip": "C:\\Users\\bonib\\Desktop\\Project\\CpuViewer\\CpuViewer\\Models\\CpuInfo.cs",
+              "RelativeToolTip": "CpuViewer\\Models\\CpuInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T16:00:01.658Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\bonib\\Desktop\\Project\\CpuViewer\\CpuViewer\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "CpuViewer\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\bonib\\Desktop\\Project\\CpuViewer\\CpuViewer\\MainWindow.xaml",
+              "RelativeToolTip": "CpuViewer\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-30T15:55:18.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\bonib\\Desktop\\Project\\CpuViewer\\CpuViewer\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "CpuViewer\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\bonib\\Desktop\\Project\\CpuViewer\\CpuViewer\\MainWindow.xaml.cs",
+              "RelativeToolTip": "CpuViewer\\MainWindow.xaml.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAAswIAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-30T15:55:15.749Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
